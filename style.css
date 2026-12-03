@@ -3,7 +3,7 @@
 
 /* Palette beige et bleu, pensée pour une projection claire */
 :root{--bg:#F2E9DA;--panel:#FFFDF7;--ink:#294E68;--lime:#75B5D0;--pink:#D39B78;--muted:#68869A}
-body{color:#294E68;background:radial-gradient(ellipse at 76% 34%,#D9EAF0 0,transparent 36%),radial-gradient(ellipse at 15% 75%,#E7D9C5 0,transparent 32%),var(--bg)}
+body{background-image: url(OIP.webp);}
 .grain{opacity:.025;mix-blend-mode:multiply}
 header{border-bottom-color:#315d7825}.brand{color:#294E68}.brand-mark{border-color:#315d7855}.brand small,.edition,.eyebrow,.intro,.scroll-cue{color:#56768B}.edition b,footer b,.eyebrow span,.top-link span{color:#4C91B2}.live-dot,.pulse{background:#4C91B2;box-shadow:0 0 14px #75B5D088}.top-link{color:#315d78}
 h1 em,h2 em{color:#4C91B2}.event-line{border-color:#315d7828}.event-line small,.below>p:not(.eyebrow){color:#5E7788}.event-icon,.spark{color:#D39B78}.scroll-wheel{border-color:#56768B88}.scroll-wheel:after{background:#4C91B2}
@@ -16,3 +16,9 @@ h1 em,h2 em{color:#4C91B2}.event-line{border-color:#315d7828}.event-line small,.
 .float-note{animation:note-drift 4s ease-in-out infinite}.note-b{animation-delay:1.7s}.brand-mark{animation:brand-glow 3.5s ease-in-out infinite}.event-icon{animation:spin-slow 14s linear infinite}.circle-label{animation:label-glow 3s ease-in-out infinite}
 @keyframes rise-in{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}@keyframes card-float{0%,100%{translate:0 0}50%{translate:0 -7px}}@keyframes qr-frame{0%,100%{border-color:#4C91B233;box-shadow:0 0 0 0 #4C91B200}50%{border-color:#4C91B2AA;box-shadow:0 0 16px 2px #4C91B220}}@keyframes note-drift{50%{translate:0 -9px}}@keyframes brand-glow{50%{border-color:#4C91B277;box-shadow:0 0 18px #4C91B220}}@keyframes label-glow{50%{color:#4C91B2;letter-spacing:.22em}}@keyframes spin-slow{to{transform:rotate(360deg)}}
 @media(prefers-reduced-motion:reduce){#particles{display:none}.float-note,.brand-mark,.event-icon,.circle-label{animation:none}.below>*{opacity:1;transform:none}.qr-card{animation:card-in 1s .15s both}}
+
+/* Discrete background and stronger text contrast. */
+body{color:#294E68;background-color:#F2E9DA;background-image:linear-gradient(rgba(242,233,218,.9),rgba(242,233,218,.9)),url("OIP.webp");background-position:center;background-repeat:no-repeat;background-size:cover;background-attachment:fixed}
+h1,h2{color:#294E68}
+.grain{opacity:.012}
+#particles{opacity:.18}
